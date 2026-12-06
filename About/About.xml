@@ -19,7 +19,7 @@
 		</li>		
 	</modDependencies>
 	<loadAfter>
-		<li>Solaris.RatkinRaceModHSK</li>
+		<li>Solaris.RatkinRaceMod</li>
 		<li>skyarkhangel.HSK.DLC</li>
 		<li>MrHydralisk.LayeredAtmosphereOrbit</li>
 	</loadAfter>
