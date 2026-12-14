@@ -36,4 +36,19 @@
 			</exclusionTags>
 		</value>
 	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/GeneDef[defName="RK_Gene_Nimble"]</xpath>
+		<value>
+			<statFactors>
+				<MeleeCritChance>1.3</MeleeCritChance>
+				<MeleeParryChance>1.3</MeleeParryChance>
+			</statFactors>
+		</value>
+	</Operation>
+
+	<!-- baseBodySize already does this -->
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/GeneDef[defName="RK_Gene_SmallBody"]/statOffsets</xpath> 
+	</Operation>
 </Patch>

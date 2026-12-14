@@ -9,4 +9,7 @@
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef[defName="RK_WoodenShield"]</xpath>
   </Operation>
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/ThingDef[defName="RK_EnergyShield"]</xpath>
+	</Operation>
 </Patch>

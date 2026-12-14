@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="SK.PatchOperationReplaceExtended">
+		<xpath>Defs/XenotypeDef[defName="RK_XenoType_Ratkin"]</xpath>
+		<value>
+			<genes Merge="true">
+				<li>FireFlammability</li>
+				<li>Immunity_Strong</li>
+				<li>MinTemp_TinyDecrease</li>
+				<li>MaxTemp_SmallDecrease</li>
+				<li>GermResist_Minor</li>
+				<li>ToxResist_Minor</li>
+				<li>MinorDarkVision</li>
+			</genes>
+		</value>
+	</Operation>
+</Patch>

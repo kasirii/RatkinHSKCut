@@ -10,45 +10,38 @@
 		<xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]</xpath>
 		<value>
 			<statBases Merge="true">
-				<Mass>50</Mass>
-				<Flammability>1.1</Flammability>
-				<ComfyTemperatureMax>31</ComfyTemperatureMax>
-				<ComfyTemperatureMin>6</ComfyTemperatureMin>
-				<ImmunityGainSpeed>1.07</ImmunityGainSpeed>
-				<CarryingCapacity>56</CarryingCapacity>
-				<PainShockThreshold>0.7</PainShockThreshold>
-				<ToxicResistance>0.25</ToxicResistance>
+				<Mass>70</Mass> <!-- baseBodySize x0.8-->
+				<MoveSpeed>4.85</MoveSpeed> <!-- RK_Gene_Nimble +0.1-->
+				<MeleeDodgeChance>0.25</MeleeDodgeChance> <!-- RK_Gene_Nimble x1.3-->
+				<MeleeCritChance>0.15</MeleeCritChance> <!-- RK_Gene_Nimble x1.3-->
+				<MeleeParryChance>0.25</MeleeParryChance> <!-- RK_Gene_Nimble x1.3-->
+				<Flammability>0.7</Flammability> <!-- FireFlammability x1.6-->
+				<ComfyTemperatureMin>12</ComfyTemperatureMin> <!-- MinTemp_TinyDecrease -5-->
+				<ComfyTemperatureMax>32</ComfyTemperatureMax> <!-- MaxTemp_SmallDecrease -5-->
+				<ImmunityGainSpeed>1</ImmunityGainSpeed> <!-- Immunity_Strong x1.1-->
+				<CarryingCapacity>75</CarryingCapacity> <!-- baseBodySize x0.8-->
+				<PainShockThreshold>0.8</PainShockThreshold> <!-- RK_Gene_FragilePain -0.1-->
+				<ToxicResistance>0</ToxicResistance> <!-- ToxResist_Minor +0.2 -->
+				<AimingDelayFactor>1</AimingDelayFactor> <!-- RK_Gene_PoorEyesight x1.15 -->
+				<!--<NightVisionEfficiency>0.05</NightVisionEfficiency>--> <!-- MinorDarkVision +0.25 -->
+				<NegotiationAbility>1</NegotiationAbility> <!-- RK_Gene_CuteFace x0.8 -->
+				<!--<SocialImpact>1</SocialImpact>--> <!-- RK_Gene_CuteFace x1.2 --> 
+				<MeatAmount>140</MeatAmount> <!-- baseBodySize x0.8-->
+				<PlantHarvestYield>1</PlantHarvestYield> <!-- RK_Gene_GoodGardening x1.3-->
+				<GermResistance>0.05</GermResistance> <!-- GermResist_Minor + 0.05-->
+				
 				<SmokeSensitivity>0.85</SmokeSensitivity>
-				<EatingSpeed>1.1</EatingSpeed>
-				<MeatAmount>35</MeatAmount>
-				<LeatherAmount>30</LeatherAmount>
-				<MeleeDodgeChance>1.15</MeleeDodgeChance>
-				<MeleeCritChance>0.9</MeleeCritChance>
-				<MeleeParryChance>0.95</MeleeParryChance>
-				<AimingDelayFactor>1.18</AimingDelayFactor>
-				<NightVisionEfficiency>0.25</NightVisionEfficiency>
-				<NegotiationAbility>0.85</NegotiationAbility>
-				<SocialImpact>1.07</SocialImpact>
-				<MiningSpeed>1.1</MiningSpeed>
 				<MiningYield>1.05</MiningYield>
 				<CollectingSpeed>1.15</CollectingSpeed>
 				<GeneralLaborSpeed>1.15</GeneralLaborSpeed>
 				<CleaningSpeed>1.15</CleaningSpeed>
 				<SmoothingSpeed>1.1</SmoothingSpeed>
-				<PlantWorkSpeed>1.1</PlantWorkSpeed>
-				<PlantHarvestYield>1.05</PlantHarvestYield>
-				<HuntingStealth>1.15</HuntingStealth>
 				<SmithingSpeed>0.95</SmithingSpeed>
 				<ElectronicCraftingSpeed>0.9</ElectronicCraftingSpeed>
-				<ConstructionSpeed>0.9</ConstructionSpeed>
-				<ResearchSpeed>0.8</ResearchSpeed>
-				<GermResistance>0.1</GermResistance>
-				<GermContainment>0.05</GermContainment>
 			</statBases>
 			<race Merge="true">
 				<leatherDef>Leather_Human</leatherDef>
 				<useMeatFrom>Human</useMeatFrom>
-				<baseHungerRate>0.9</baseHungerRate>
 			</race>
 			<alienRace IgnoreIfNoMatchingField="True" Merge="true">
 				<raceRestriction Merge="false">
@@ -102,7 +95,7 @@
 					<capacities>
 						<li>Scratch</li>
 					</capacities>
-					<power>9</power>
+					<power>5</power>
 					<cooldownTime>1.15</cooldownTime>
 					<linkedBodyPartsGroup>LeftHandClawsGroup</linkedBodyPartsGroup>
 					<surpriseAttack>
@@ -132,7 +125,7 @@
 					<capacities>
 						<li>Scratch</li>
 					</capacities>
-					<power>9</power>
+					<power>5</power>
 					<cooldownTime>1.15</cooldownTime>
 					<linkedBodyPartsGroup>RightHandClawsGroup</linkedBodyPartsGroup>
 					<surpriseAttack>
